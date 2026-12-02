@@ -19,7 +19,9 @@ Selon Jones (2019), et Sumeracki & Kaminske (2019), la recherche pédagogique a 
 
 La “Retrieval Practice” (pratique de *remémoration*) est décrite, notamment par Jones (2019), comme une méthode pédagogique consistant à “faire remonter” dans la mémoire de travail des notions, termes et concepts abordés précédemment (par exemple lors de la dernière leçon). “En se remémorant, on consolide le souvenir” selon Chamberland (2015). 
 
-Plutôt que relire les informations de manière passive, faites ressortir les informations de votre cerveau en faisant un **effort mental**. Le meilleur moyen est de se questionner: cela oblige votre 🧠 cerveau à retrouver l’information, ce qui consolide les connexions neurales et renforce la mémorisation.
+Plutôt que relire les informations de manière passive, faites ressortir les informations de votre cerveau en faisant un **effort mental**. 
+
+Le meilleur moyen est de se questionner: cela oblige votre 🧠 cerveau à retrouver l’information. Avec l'effet de consolider les connexions neurales et renforcer la mémorisation.
 
 Exemple: beaucoup de personnes pensent qu’il est utile de relire un texte plusieurs fois et de le 🖍surligner en plusieurs couleurs. En réalité, cela n’aide pas beaucoup à mémoriser. Il est plus efficace de:
 
